@@ -152,6 +152,7 @@ final class io.github.androidpoet.cloudflare.d1/D1Meta { // io.github.androidpoe
 final class io.github.androidpoet.cloudflare.d1/D1QueryBuilder { // io.github.androidpoet.cloudflare.d1/D1QueryBuilder|null[0]
     constructor <init>() // io.github.androidpoet.cloudflare.d1/D1QueryBuilder.<init>|<init>(){}[0]
 
+    final fun build(): kotlin.collections/Map<kotlin/String, kotlin/String> // io.github.androidpoet.cloudflare.d1/D1QueryBuilder.build|build(){}[0]
     final fun eq(kotlin/String, kotlin/String) // io.github.androidpoet.cloudflare.d1/D1QueryBuilder.eq|eq(kotlin.String;kotlin.String){}[0]
     final fun gt(kotlin/String, kotlin/String) // io.github.androidpoet.cloudflare.d1/D1QueryBuilder.gt|gt(kotlin.String;kotlin.String){}[0]
     final fun gte(kotlin/String, kotlin/String) // io.github.androidpoet.cloudflare.d1/D1QueryBuilder.gte|gte(kotlin.String;kotlin.String){}[0]
@@ -252,6 +253,12 @@ final class io.github.androidpoet.cloudflare.d1/D1ReadReplication { // io.github
 }
 
 final class io.github.androidpoet.cloudflare.d1/D1Table { // io.github.androidpoet.cloudflare.d1/D1Table|null[0]
+    final val client // io.github.androidpoet.cloudflare.d1/D1Table.client|{}client[0]
+        final fun <get-client>(): io.github.androidpoet.cloudflare.client/CloudflareClient // io.github.androidpoet.cloudflare.d1/D1Table.client.<get-client>|<get-client>(){}[0]
+    final val table // io.github.androidpoet.cloudflare.d1/D1Table.table|{}table[0]
+        final fun <get-table>(): kotlin/String // io.github.androidpoet.cloudflare.d1/D1Table.table.<get-table>|<get-table>(){}[0]
+
+    final fun endpoint(): kotlin/String // io.github.androidpoet.cloudflare.d1/D1Table.endpoint|endpoint(){}[0]
     final suspend fun delete(kotlin/Function1<io.github.androidpoet.cloudflare.d1/D1QueryBuilder, kotlin/Unit>): io.github.androidpoet.cloudflare.core.result/CloudflareResult<kotlin/String> // io.github.androidpoet.cloudflare.d1/D1Table.delete|delete(kotlin.Function1<io.github.androidpoet.cloudflare.d1.D1QueryBuilder,kotlin.Unit>){}[0]
     final suspend inline fun <#A1: reified kotlin/Any?> insert(#A1): io.github.androidpoet.cloudflare.core.result/CloudflareResult<#A1> // io.github.androidpoet.cloudflare.d1/D1Table.insert|insert(0:0){0§<kotlin.Any?>}[0]
     final suspend inline fun <#A1: reified kotlin/Any?> select(noinline kotlin/Function1<io.github.androidpoet.cloudflare.d1/D1QueryBuilder, kotlin/Unit> = ...): io.github.androidpoet.cloudflare.core.result/CloudflareResult<kotlin.collections/List<#A1>> // io.github.androidpoet.cloudflare.d1/D1Table.select|select(kotlin.Function1<io.github.androidpoet.cloudflare.d1.D1QueryBuilder,kotlin.Unit>){0§<kotlin.Any?>}[0]

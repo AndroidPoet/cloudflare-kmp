@@ -92,6 +92,7 @@ public final class io/github/androidpoet/cloudflare/kv/KvClient {
 	public fun <init> (Lio/github/androidpoet/cloudflare/client/CloudflareClient;)V
 	public final fun delete (Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public final fun get (Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun getClient ()Lio/github/androidpoet/cloudflare/client/CloudflareClient;
 	public final fun putText (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 }
 

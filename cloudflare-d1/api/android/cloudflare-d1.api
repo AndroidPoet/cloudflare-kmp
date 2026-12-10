@@ -142,6 +142,7 @@ public final class io/github/androidpoet/cloudflare/d1/D1Meta$Companion {
 
 public final class io/github/androidpoet/cloudflare/d1/D1QueryBuilder {
 	public fun <init> ()V
+	public final fun build ()Ljava/util/Map;
 	public final fun eq (Ljava/lang/String;Ljava/lang/String;)V
 	public final fun gt (Ljava/lang/String;Ljava/lang/String;)V
 	public final fun gte (Ljava/lang/String;Ljava/lang/String;)V
@@ -244,5 +245,8 @@ public final class io/github/androidpoet/cloudflare/d1/D1ReadReplication$Compani
 
 public final class io/github/androidpoet/cloudflare/d1/D1Table {
 	public final fun delete (Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun endpoint ()Ljava/lang/String;
+	public final fun getClient ()Lio/github/androidpoet/cloudflare/client/CloudflareClient;
+	public final fun getTable ()Ljava/lang/String;
 }
 

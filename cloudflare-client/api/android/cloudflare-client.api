@@ -57,8 +57,10 @@ public final class io/github/androidpoet/cloudflare/client/api/CloudflareApiClie
 }
 
 public final class io/github/androidpoet/cloudflare/client/api/CloudflareApiClientExtKt {
+	public static final fun decodeEnvelopePage (Lio/github/androidpoet/cloudflare/core/result/CloudflareResult;Lkotlinx/serialization/json/Json;Lkotlinx/serialization/KSerializer;)Lio/github/androidpoet/cloudflare/core/result/CloudflareResult;
 	public static final fun decodeEnvelopeUnit (Lio/github/androidpoet/cloudflare/core/result/CloudflareResult;Lkotlinx/serialization/json/Json;)Lio/github/androidpoet/cloudflare/core/result/CloudflareResult;
 	public static synthetic fun decodeEnvelopeUnit$default (Lio/github/androidpoet/cloudflare/core/result/CloudflareResult;Lkotlinx/serialization/json/Json;ILjava/lang/Object;)Lio/github/androidpoet/cloudflare/core/result/CloudflareResult;
+	public static final fun toError (Lio/github/androidpoet/cloudflare/core/api/CloudflareEnvelope;)Lio/github/androidpoet/cloudflare/core/result/CloudflareError;
 }
 
 public final class io/github/androidpoet/cloudflare/client/api/CloudflarePage {

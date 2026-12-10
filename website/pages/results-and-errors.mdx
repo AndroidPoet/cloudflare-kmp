@@ -52,11 +52,11 @@ without parsing strings:
 
 ```kotlin
 when (val r = call()) {
-    is CloudflareResult.Failure -> when (r.error) {
-        is CloudflareError.Network    -> retryLater()
-        is CloudflareError.Http       -> showStatus(r.error.status)
-        is CloudflareError.Decoding   -> reportBug(r.error.message)
-        is CloudflareError.Unknown    -> showGeneric()
+    is CloudflareResult.Failure -> when (r.error.category) {
+        CloudflareErrorCategory.Network       -> retryLater()
+        CloudflareErrorCategory.Serialization -> reportBug(r.error.message)
+        CloudflareErrorCategory.Unknown       -> showGeneric()
+        else                                  -> showStatus(r.error.statusCode)
     }
     is CloudflareResult.Success -> render(r.value)
 }

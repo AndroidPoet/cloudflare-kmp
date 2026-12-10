@@ -98,6 +98,9 @@ final class io.github.androidpoet.cloudflare.kv/KvBulkWriteEntry { // io.github.
 final class io.github.androidpoet.cloudflare.kv/KvClient { // io.github.androidpoet.cloudflare.kv/KvClient|null[0]
     constructor <init>(io.github.androidpoet.cloudflare.client/CloudflareClient) // io.github.androidpoet.cloudflare.kv/KvClient.<init>|<init>(io.github.androidpoet.cloudflare.client.CloudflareClient){}[0]
 
+    final val client // io.github.androidpoet.cloudflare.kv/KvClient.client|{}client[0]
+        final fun <get-client>(): io.github.androidpoet.cloudflare.client/CloudflareClient // io.github.androidpoet.cloudflare.kv/KvClient.client.<get-client>|<get-client>(){}[0]
+
     final suspend fun delete(kotlin/String, kotlin/String): io.github.androidpoet.cloudflare.core.result/CloudflareResult<kotlin/String> // io.github.androidpoet.cloudflare.kv/KvClient.delete|delete(kotlin.String;kotlin.String){}[0]
     final suspend fun get(kotlin/String, kotlin/String): io.github.androidpoet.cloudflare.core.result/CloudflareResult<kotlin/String> // io.github.androidpoet.cloudflare.kv/KvClient.get|get(kotlin.String;kotlin.String){}[0]
     final suspend fun putText(kotlin/String, kotlin/String, kotlin/String): io.github.androidpoet.cloudflare.core.result/CloudflareResult<kotlin/String> // io.github.androidpoet.cloudflare.kv/KvClient.putText|putText(kotlin.String;kotlin.String;kotlin.String){}[0]
